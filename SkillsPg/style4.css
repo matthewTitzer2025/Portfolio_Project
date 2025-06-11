@@ -108,8 +108,18 @@ h5 {
 
 .logo {
     width: 147px;
-    padding-top: 7px;
+    padding: 5px;
     margin-right: 14.5px;
     float: right;
     display: block;
+    
 }
+
+.menu {
+    position: fixed;
+    top: 0; 
+    width: 100%; 
+   
+    z-index: 1000; /* make sure it stays above other content */
+  /*  box-shadow: 0 2px 4px rgba(0,0,0,0.1); *//* optional: subtle shadow */
+  }
